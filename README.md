@@ -4,7 +4,6 @@ Two independent mods for CK3 1.21.1.1 let you play a single ruler across centuri
 
 | Personal Immortality — Eternal Progression | Culture Traditions Reform |
 | --- | --- |
-| ![Eternal Youth](personal_immortality/thumbnail.png) | ![Traditions](culture_traditions_reform/thumbnail.png) |
 | [Download 1.3.0](packages/personal-immortality-1.3.0.zip) · [Details](workshop/personal-immortality.md) | [Download 1.1.0](packages/culture-traditions-reform-1.1.0.zip) · [Details](workshop/culture-traditions-reform.md) |
 | Choose Eternal Youth in the Ruler Designer from age 16. The trait costs 10,000 points and stays with the original ruler. | Cultures get eight base tradition slots. Reforms take up to five years, with no extra delay for replacing a tradition or starting the next reform. |
 
