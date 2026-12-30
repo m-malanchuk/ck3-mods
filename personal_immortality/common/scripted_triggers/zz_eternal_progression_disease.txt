@@ -1,0 +1,16 @@
+﻿# Keep the standard disease check and exclude selected diseases for Eternal Youth.
+can_contract_disease_trigger = {
+    trigger_if = {
+        limit = {
+            OR = {
+                trait:$DISEASE$ = trait:cancer
+                trait:$DISEASE$ = trait:leper
+                trait:$DISEASE$ = trait:lovers_pox
+                trait:$DISEASE$ = trait:early_great_pox
+                trait:$DISEASE$ = trait:great_pox
+            }
+        }
+        NOT = { has_trait = ep_eternal_youth }
+    }
+    can_contract_disease_trait_scope_trigger = { DISEASE = trait:$DISEASE$ }
+}

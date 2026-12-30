@@ -1,0 +1,14 @@
+﻿ep_eternal_youth = {
+    icon = "ep_eternal_youth.dds"
+    minimum_age = 16
+    ruler_designer_cost = 10000
+    random_creation_weight = 0
+
+    immortal = yes
+    no_prowess_loss_from_age = yes
+    long_reign_bonus_mult = -1000
+
+    flag = is_immortal
+    flag = immortal_visuals
+    flag = immortal_fertility
+}

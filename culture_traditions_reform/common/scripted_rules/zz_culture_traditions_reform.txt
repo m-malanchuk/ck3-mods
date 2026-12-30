@@ -1,0 +1,4 @@
+﻿# Old cooldown variables can stay in saved cultures without blocking reform.
+can_add_tradition = {
+    always = yes
+}

@@ -1,0 +1,61 @@
+﻿on_trait_gained = {
+    on_actions = { ep_check_protected_disease_trait_gain }
+}
+
+on_birthday = {
+    on_actions = { ep_clear_protected_diseases }
+}
+
+ep_check_protected_disease_trait_gain = {
+    trigger = {
+        OR = {
+            scope:trait = trait:cancer
+            scope:trait = trait:leper
+            scope:trait = trait:lovers_pox
+            scope:trait = trait:early_great_pox
+            scope:trait = trait:great_pox
+            scope:trait = trait:ep_eternal_youth
+        }
+    }
+    on_actions = { ep_clear_protected_diseases }
+}
+
+ep_clear_protected_diseases = {
+    trigger = {
+        has_trait = ep_eternal_youth
+        OR = {
+            has_trait = cancer
+            has_trait = leper
+            has_trait = lovers_pox
+            has_trait = early_great_pox
+            has_trait = great_pox
+        }
+    }
+    effect = {
+        if = {
+            limit = { has_trait = cancer }
+            recover_from_disease_effect = { DISEASE = cancer }
+        }
+        if = {
+            limit = { has_trait = leper }
+            recover_from_disease_effect = { DISEASE = leper }
+        }
+        # No standard recovery event clears the early syphilis trait.
+        if = {
+            limit = { has_trait = early_great_pox }
+            remove_trait = early_great_pox
+        }
+        if = {
+            limit = { has_trait = lovers_pox }
+            recover_from_disease_effect = { DISEASE = lovers_pox }
+        }
+        if = {
+            limit = { has_trait = great_pox }
+            recover_from_disease_effect = { DISEASE = great_pox }
+        }
+        if = {
+            limit = { has_any_illness = no }
+            remove_disease_treatment_effect = yes
+        }
+    }
+}

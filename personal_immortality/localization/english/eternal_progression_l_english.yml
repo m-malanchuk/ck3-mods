@@ -1,0 +1,8 @@
+﻿l_english:
+ trait_ep_eternal_youth: "Eternal Youth"
+ trait_ep_eternal_youth_desc: "Time has no power over this character’s body. Centuries pass, yet their flesh remains young. Steel, disease, and human treachery can still end their life."
+ rule_ep_adult_age_limits: "Eternal Youth: Conqueror age limits"
+ setting_ep_adult_age_limits_standard: "Standard age limits"
+ setting_ep_adult_age_limits_standard_desc: "The Conqueror eligibility roll uses the standard upper age limits."
+ setting_ep_adult_age_limits_youth: "Ignore upper age limits with Eternal Youth"
+ setting_ep_adult_age_limits_youth_desc: "A player character with Eternal Youth can qualify for the ordinary Conqueror roll past its upper age limits. All other requirements still apply."

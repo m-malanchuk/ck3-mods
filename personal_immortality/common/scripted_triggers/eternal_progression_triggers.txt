@@ -1,0 +1,6 @@
+﻿ep_ignore_conqueror_age_limit = {
+    has_trait = ep_eternal_youth
+    is_ai = no
+    is_adult = yes
+    has_game_rule = ep_adult_age_limits_youth
+}

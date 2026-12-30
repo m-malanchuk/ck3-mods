@@ -1,0 +1,7 @@
+﻿ep_adult_age_limits = {
+    categories = { tweaks }
+    default = ep_adult_age_limits_standard
+
+    ep_adult_age_limits_standard = {}
+    ep_adult_age_limits_youth = {}
+}
